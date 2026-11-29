@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Mealify restaurant website cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fb6a6"/><stop offset="1" stop-color="#2b6cb0"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient></defs>
+<rect width="600" height="380" fill="url(#g)"/>
+<circle cx="520" cy="60" r="130" fill="#fff" opacity=".07"/><circle cx="70" cy="340" r="110" fill="#fff" opacity=".07"/>
+<rect x="60" y="40" width="480" height="300" rx="14" fill="#0b1226" opacity=".92"/>
+<path d="M60 54a14 14 0 0 1 14-14h452a14 14 0 0 1 14 14v18H60z" fill="#162042"/>
+<circle cx="82" cy="56" r="5" fill="#ff6b6b"/><circle cx="100" cy="56" r="5" fill="#ffd166"/><circle cx="118" cy="56" r="5" fill="#4cd9a0"/>
+<rect x="150" y="48" width="280" height="16" rx="8" fill="#0b1226" opacity=".7"/>
+<g transform="translate(395 160)"><ellipse cx="0" cy="84" rx="82" ry="10" fill="#000" opacity=".3"/>
+<path d="M-70 70a70 62 0 0 1 140 0z" fill="#e8ecf5"/><rect x="-80" y="70" width="160" height="10" rx="5" fill="#cfd6e6"/><circle cx="0" cy="2" r="9" fill="#cfd6e6"/>
+<path d="M-48 52a48 40 0 0 1 30-34" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>
+<g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"><path d="M-30 -30q-8-10 0-20"/><path d="M0 -40q-8-10 0-20"/><path d="M30 -30q-8-10 0-20"/></g></g><rect x="90" y="92" width="150" height="12" rx="6" fill="#fff"/><rect x="90" y="114" width="110" height="8" rx="4" fill="#fff" opacity=".45"/><rect x="90" y="140" width="84" height="26" rx="13" fill="#4cd9a0"/><rect x="90" y="184" width="130" height="7" rx="3.5" fill="#fff" opacity=".25"/><rect x="90" y="198" width="100" height="7" rx="3.5" fill="#fff" opacity=".25"/><rect x="90" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="110" cy="280" r="9" fill="#4cd9a0"/><rect x="126" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="126" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/><rect x="238" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="258" cy="280" r="9" fill="#4cd9a0"/><rect x="274" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="274" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/><rect x="386" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="406" cy="280" r="9" fill="#4cd9a0"/><rect x="422" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="422" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/>
+</svg>

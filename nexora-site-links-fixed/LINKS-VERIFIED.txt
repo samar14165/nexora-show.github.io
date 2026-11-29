@@ -1,0 +1,14 @@
+LIVE DEMO LINKS — checked against the URLs supplied by Samar
+
+Yummy: https://funny-choux-6874c5.netlify.app
+Nexora Technologies: https://helpful-strudel-eb45db.netlify.app
+Fit-out company website: https://courageous-pudding-36489b.netlify.app
+Family Bakery: https://jade-sunshine-e94a19.netlify.app
+Fokir: https://charming-lily-15ed1e.netlify.app
+DevFolio: https://cheerful-sopapillas-7033dc.netlify.app
+Daniels: https://sunny-gaufre-d92319.netlify.app
+Product Manager (CRUD): https://stunning-bonbon-8ae03e.netlify.app
+Smart Login System: https://phenomenal-llama-0098ec.netlify.app
+Mealify: https://cosmic-sunflower-3288a3.netlify.app
+
+Note: Mealify uses cosmic-sunflower; Smart Login uses phenomenal-llama. The second URL pasted after Smart Login was recognized as Mealify's URL, not a second login deployment.

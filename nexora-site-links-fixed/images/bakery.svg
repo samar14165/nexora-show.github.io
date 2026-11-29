@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Family Bakery website cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2a65a"/><stop offset="1" stop-color="#b5651d"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient></defs>
+<rect width="600" height="380" fill="url(#g)"/>
+<circle cx="520" cy="60" r="130" fill="#fff" opacity=".07"/><circle cx="70" cy="340" r="110" fill="#fff" opacity=".07"/>
+<rect x="60" y="40" width="480" height="300" rx="14" fill="#0b1226" opacity=".92"/>
+<path d="M60 54a14 14 0 0 1 14-14h452a14 14 0 0 1 14 14v18H60z" fill="#162042"/>
+<circle cx="82" cy="56" r="5" fill="#ff6b6b"/><circle cx="100" cy="56" r="5" fill="#ffd166"/><circle cx="118" cy="56" r="5" fill="#4cd9a0"/>
+<rect x="150" y="48" width="280" height="16" rx="8" fill="#0b1226" opacity=".7"/>
+<g transform="translate(395 160)"><ellipse cx="0" cy="84" rx="82" ry="10" fill="#000" opacity=".3"/>
+<path d="M-78 70c-14-52 24-84 78-84s92 32 78 84z" fill="#d9944a"/><path d="M-78 70h156v10a10 10 0 0 1-10 10h-136a10 10 0 0 1-10-10z" fill="#b8742e"/>
+<g stroke="#a8631f" stroke-width="6" stroke-linecap="round"><path d="M-40 34l14 -22"/><path d="M-6 28l14 -26"/><path d="M28 34l14 -22"/></g>
+<circle cx="-56" cy="44" r="3" fill="#f2c27f"/><circle cx="58" cy="46" r="3" fill="#f2c27f"/></g><rect x="90" y="92" width="150" height="12" rx="6" fill="#fff"/><rect x="90" y="114" width="110" height="8" rx="4" fill="#fff" opacity=".45"/><rect x="90" y="140" width="84" height="26" rx="13" fill="#ffd166"/><rect x="90" y="184" width="130" height="7" rx="3.5" fill="#fff" opacity=".25"/><rect x="90" y="198" width="100" height="7" rx="3.5" fill="#fff" opacity=".25"/><rect x="90" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="110" cy="280" r="9" fill="#ffd166"/><rect x="126" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="126" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/><rect x="238" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="258" cy="280" r="9" fill="#ffd166"/><rect x="274" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="274" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/><rect x="386" y="258" width="132" height="64" rx="10" fill="url(#s)" stroke="#fff" stroke-opacity=".12"/><circle cx="406" cy="280" r="9" fill="#ffd166"/><rect x="422" y="274" width="60" height="7" rx="3.5" fill="#fff" opacity=".6"/><rect x="422" y="288" width="40" height="6" rx="3" fill="#fff" opacity=".25"/>
+</svg>
